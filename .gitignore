@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Expo & Metro
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+
+# Local environment secrets (NEVER commit .env)
+.env
+.env.*
+!.env.example
+
+# Generated local artifacts, archives, and logs
+*.zip
+qr_expo.png
+coverage/
+*.log
+*_log.txt
+expo_*_log.txt
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+docs/TESTING_OUTPUT_LOG.txt
+
+# Private local test exports & evidence
+*.pdf
+tmp/
+temp/
+
+# Native build outputs & signing keys
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+*.tsbuildinfo
+/ios
+/android
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
